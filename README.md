@@ -105,8 +105,8 @@ The process I use for enumeration, testing assumptions, post access checks, priv
 
 <br>
 
-**3D Animation and Blender Workflow (Learning Project)**  
-Explored a 3D character animation workflow using Blender and Python scripting, with iterative work on character poses, gestures, animation timing, and rendered output. This project is an ongoing exploration of technical animation and the challenges of turning character movement into convincing 3D motion.
+**Game Asset Analysis, Reverse Engineering & 3D Animation (Learning Project)**  
+Investigated game file structures and traced how game assets are organized, modified, and used in the modding workflow. Explored character animation using Blender and Python scripting, including poses, gestures, timing, and rendering. Applied reverse-engineering fundamentals, systematic investigation, and technical troubleshooting to understand how game components work together.
 
 **[Android Mobile Prototypes](https://github.com/andyspyro/Security-engineering-projects/tree/main/android-mobile-prototypes)**  
 Kotlin and Jetpack Compose work. The retained Reply Time Tracker includes state, input parsing, list views, and a live timer. I also tested an HR workflow prototype, but I no longer have that original source.
